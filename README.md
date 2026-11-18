@@ -2,7 +2,7 @@
 
 Repositorio de soporte técnico para el paper:
 
-> **"El Dilema de JSONB en SGBD Objeto-Relacionales: Flexibilidad de Esquema vs. Sobrecosto de Indexación (GIN) y Reconstrucción en Disco en PostgreSQL"**
+> **"Evaluación de rendimiento de datos semiestructurados en PostgreSQL: EAV, JSONB e indexación frente a tipos compuestos"**
 
 Cátedra: Administración de Bases de Datos – UTN FRLP.
 
